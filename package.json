@@ -1,0 +1,22 @@
+{
+  "name": "app-template",
+  "version": "1.0.0",
+  "description": "app teamplte by diengv",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "author": "DienGV",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^6.3.6"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.14",
+    "chart.js": "^4.5.0",
+    "tailwindcss": "^4.1.14"
+  }
+}
